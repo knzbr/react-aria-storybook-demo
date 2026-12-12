@@ -26,7 +26,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.5.14",
     "@playwright/test": "^1.63.0",
-    "@storybook/react-webpack5": "^10.6.0",
+    "@storybook/react-webpack5": "^11.0.5",
     "@stylistic/eslint-plugin": "^5.10.0",
     "@swc/core": "^1.15.40",
     "@tsconfig/node22": "^22.0.6",
